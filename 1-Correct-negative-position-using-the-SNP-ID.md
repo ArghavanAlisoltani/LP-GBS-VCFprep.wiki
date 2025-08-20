@@ -1,6 +1,6 @@
 # VCF POS Correction from ID — Guide
 
-### This page documents a tiny Bash wrapper around an `awk` one-liner that updates the **POS** field (column 2) in a VCF by extracting the *true position* from the **ID** field (column 3). It keeps header lines unchanged.
+#### This page documents a tiny Bash wrapper around an `awk` one-liner that updates the **POS** field (column 2) in a VCF by extracting the *true position* from the **ID** field (column 3). It keeps header lines unchanged.
 
 ---
 
