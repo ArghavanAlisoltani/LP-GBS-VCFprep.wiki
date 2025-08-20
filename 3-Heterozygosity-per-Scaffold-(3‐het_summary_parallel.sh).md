@@ -9,7 +9,7 @@ Emits a TSV with: CHROM, POS, ID, NUM_HET, PCT_HET.
 ---
 
 ### Script
-** make sure to change the following part in the last line of the script to include your path: /path/to/vcfs/*.vcf
+** In the last line of the script, replace /path/to/vcfs/*.vcf with the path to your VCF files.
 
 ```
 parallel -j 16 "mkdir -p het_summaries; \
