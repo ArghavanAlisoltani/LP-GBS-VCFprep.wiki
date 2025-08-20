@@ -20,8 +20,8 @@ If x > 2,147,483,647 → y = x − 4,294,967,296 (= x − 2³², negative)
 #### Recovering the original position
 
 Given a negative stored value y:
-
 x = y + 4,294,967,296
+
 ---
 
 ---
