@@ -7,6 +7,7 @@ Welcome to the LP-GBS-VCFprep wiki!
 [[0-Prerequisites]]
 
 [[1-Correct Negative position using the SNP ID]]
+
 [[2-Split Scaffolds]]
 
 [[2-Heterozygosity-snapshot]]
