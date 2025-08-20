@@ -12,7 +12,7 @@ Welcome to the LP-GBS-VCFprep wiki!
 
 [[3 Heterozygosity per Scaffold (S3‐het_summary_parallel.sh)]]
 
-[[4-Check presence of duplicate positions (S4_check_for_duplicates_parallel.sh]]
+[[4-Check presence of duplicate positions (S4_check_for_duplicates_parallel.sh)]]
 
 [[5-Detect-duplicates-and-score-heterozygosity]]
 
