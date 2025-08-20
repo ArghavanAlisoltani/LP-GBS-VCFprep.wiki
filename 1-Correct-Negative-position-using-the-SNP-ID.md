@@ -1,13 +1,15 @@
 # VCF POS Correction from ID — Guide
 
-This page documents a tiny Bash wrapper around an `awk` one-liner that updates the **POS** field (column 2) in a VCF by extracting the *true position* from the **ID** field (column 3). It keeps header lines unchanged.
+### This page documents a tiny Bash wrapper around an `awk` one-liner that updates the **POS** field (column 2) in a VCF by extracting the *true position* from the **ID** field (column 3). It keeps header lines unchanged.
+
 ---
-## Note:
-### POS Overflow in bcftools / vcftools
+
+### Note
+#### POS Overflow in bcftools / vcftools
 
 POS is stored as a 32-bit signed integer. Max representable value: 2,147,483,647 (2³¹−1). Positions greater than 2,147,483,647 wrap into the negative range due to two’s-complement overflow.
 
-### Rule
+#### Rule
 
 Let x be the true position and y the stored value:
 
@@ -15,12 +17,12 @@ If x ≤ 2,147,483,647 → y = x
 
 If x > 2,147,483,647 → y = x − 4,294,967,296 (= x − 2³², negative)
 
-### Recovering the original position
+#### Recovering the original position
 
 Given a negative stored value y:
 
 x = y + 4,294,967,296
-
+---
 
 ---
 
