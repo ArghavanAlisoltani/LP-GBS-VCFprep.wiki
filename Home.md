@@ -8,7 +8,7 @@ Welcome to the LP-GBS-VCFprep wiki!
 
 [[1‐Correct Negative position using the SNP ID (S1_vcf_set_pos_from_id.sh)]]
 
-[[2-Split Scaffolds (S2_parallel_split.sh)]]
+[[2‐Split Scaffolds (S2_parallel_split.sh)]]
 
 [[3 Heterozygosity per Scaffold (S3‐het_summary_parallel.sh)]]
 
