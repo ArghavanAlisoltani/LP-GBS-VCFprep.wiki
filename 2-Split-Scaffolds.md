@@ -19,6 +19,7 @@ scaffold_ID_No.txt: newline-separated list of scaffold numbers (only numeric par
 ---
 
 ### Script
+** In the last line of the script, replace /path/to/vcfs/*.vcf with the path to your VCF files.
 
 ```
 parallel -j 16 -a scaffold_ID_No.txt \
