@@ -2,7 +2,7 @@
 
 This page documents a tiny Bash wrapper around an `awk` one-liner that updates the **POS** field (column 2) in a VCF by extracting the *true position* from the **ID** field (column 3). It keeps header lines unchanged.
 
-> **Scope:** The estimated run time is approximately 14 minutes
+> The estimated run time is approximately 14 minutes
 
 ---
 
