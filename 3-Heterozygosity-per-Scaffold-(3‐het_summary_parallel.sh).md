@@ -9,6 +9,8 @@ Emits a TSV with: CHROM, POS, ID, NUM_HET, PCT_HET.
 ---
 
 ### Script
+** make sure to change the following part in the last line of the script to include your path: /path/to/vcfs/*.vcf
+
 ```
 parallel -j 16 "mkdir -p het_summaries; \
 awk -F'\t' 'BEGIN { OFS=\"\t\"; print \"CHROM\", \"POS\", \"ID\", \"NUM_HET\", \"PCT_HET\" } \
