@@ -26,10 +26,10 @@ This page documents a tiny Bash wrapper around an `awk` one-liner that updates t
 
 ## Installation
 
-1. Add the script below to your repository as `vcf_set_pos_from_id.sh`.
+1. Add the script below to your repository as `S1_vcf_set_pos_from_id.sh`.
 2. Make it executable:
    ```bash
-   chmod +x vcf_set_pos_from_id.sh
+   chmod +x S1_vcf_set_pos_from_id.sh
    ```
 3. (Optional) Place it in your `PATH`, e.g. `~/bin`.
 
