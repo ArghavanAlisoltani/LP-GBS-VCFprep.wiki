@@ -24,8 +24,6 @@ x = y + 4,294,967,296
 
 ---
 
----
-
 ## Overview
 
 - **Input:** Any VCF (plain or streamed via `stdin`).
