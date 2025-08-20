@@ -10,7 +10,7 @@ Welcome to the LP-GBS-VCFprep wiki!
 
 [[2-Split Scaffolds]]
 
-[[2-Heterozygosity-snapshot]]
+[[3 Heterozygosity per Scaffold (3‐het_summary_parallel.sh)]]
 
 [[3-Presence-of-duplicate-positions]]
 
