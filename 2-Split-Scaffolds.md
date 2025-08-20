@@ -1,4 +1,4 @@
-#Split a VCF into per-scaffold files (GNU Parallel + AWK)
+# Split a VCF into per-scaffold files (GNU Parallel + AWK)
 
 ### This script splits a single VCF into multiple per-scaffold VCFs in parallel, preserving the header in each output file.
 
