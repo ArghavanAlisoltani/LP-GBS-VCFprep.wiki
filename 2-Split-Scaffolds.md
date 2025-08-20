@@ -1,16 +1,16 @@
-# Split a VCF into per-scaffold files (GNU Parallel + AWK)
+## Split a VCF into per-scaffold files (GNU Parallel + AWK)
 
-### This script splits a single VCF into multiple per-scaffold VCFs in parallel, preserving the header in each output file.
+#### This script splits a single VCF into multiple per-scaffold VCFs in parallel, preserving the header in each output file.
 
 ---
 
-## Requirements
+### Requirements
 
 GNU Parallel
 
 awk (gawk/mawk/posix awk)
 
-## Inputs
+### Inputs
 
 corrected_pos.vcf: source VCF.
 
@@ -18,14 +18,14 @@ scaffold_ID_No.txt: newline-separated list of scaffold numbers (only numeric par
 
 ---
 
-## code
+### Script
 
 ```
 parallel -j 16 -a scaffold_ID_No.txt \
 'awk -v c="scaffold_{}" '\''BEGIN{OFS="\t"} /^#/ {print > (c".vcf")} !/^#/ && $1 == c {print > (c".vcf")}'\'' scratch/arghavan/LP/vcf_v1/Aria_processed/S1_correct_pos/corrected_pos.vcf'
 
 ```
-## optional file organization code
+### Optional file organization
 
 ```
 mkdir splitted_scaffolds
