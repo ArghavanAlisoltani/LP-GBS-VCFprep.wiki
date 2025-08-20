@@ -6,7 +6,7 @@ Welcome to the LP-GBS-VCFprep wiki!
 
 [[0-Prerequisites]]
 
-[[1-Correct Negative position using the SNP ID (S1_vcf_set_pos_from_id.sh)]]
+[[1‐Correct Negative position using the SNP ID (S1_vcf_set_pos_from_id.sh)]]
 
 [[2-Split Scaffolds (S2_parallel_split.sh)]]
 
