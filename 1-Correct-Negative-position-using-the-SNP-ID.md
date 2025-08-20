@@ -4,7 +4,8 @@ This page documents a tiny Bash wrapper around an `awk` one-liner that updates t
 
 > **Scope:** This guide corresponds to **Option 1** (a small Bash wrapper) requested above. The underlying AWK logic is unchanged.
 
-estimated run time is ~14 min
+The estimated run time is approximately 14 minutes
+
 ---
 
 ## Overview
