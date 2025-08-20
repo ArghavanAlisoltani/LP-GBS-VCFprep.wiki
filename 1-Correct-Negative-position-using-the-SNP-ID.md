@@ -1,8 +1,26 @@
 # VCF POS Correction from ID — Guide
 
 This page documents a tiny Bash wrapper around an `awk` one-liner that updates the **POS** field (column 2) in a VCF by extracting the *true position* from the **ID** field (column 3). It keeps header lines unchanged.
+---
+# Note:
+## POS Overflow in bcftools / vcftools
 
-> The estimated run time is approximately 14 minutes
+POS is stored as a 32-bit signed integer. Max representable value: 2,147,483,647 (2³¹−1). Positions greater than 2,147,483,647 wrap into the negative range due to two’s-complement overflow.
+
+## Rule
+
+Let x be the true position and y the stored value:
+
+If x ≤ 2,147,483,647 → y = x
+
+If x > 2,147,483,647 → y = x − 4,294,967,296 (= x − 2³², negative)
+
+## Recovering the original position
+
+Given a negative stored value y:
+
+x = y + 4,294,967,296
+
 
 ---
 
@@ -11,6 +29,8 @@ This page documents a tiny Bash wrapper around an `awk` one-liner that updates t
 - **Input:** Any VCF (plain or streamed via `stdin`).
 - **Output:** A VCF where each data line’s POS is replaced with the 3rd underscore-delimited token from the ID (i.e., `split($3, id_parts, "_")` and uses `id_parts[3]`).
 - **Headers (**``**)** are passed through untouched.
+
+> The estimated run time is approximately 14 minutes
 
 > **Assumption:** Your ID field is underscore (`_`) separated and the 3rd token equals the true genomic position. Example ID: `scaf_001_123456_snpA` → `POS=123456`.
 
@@ -156,63 +176,5 @@ awk -F'\t' 'BEGIN{OFS="\t"} !/^#/ {print $1,$2,$3; if(++n==5) exit}' corrected_p
 awk -F'\t' 'BEGIN{ok=1} !/^#/ {split($3,a,"_"); if($2!=a[3]) {ok=0; exit}} END{exit(ok?0:1)}' corrected_pos.vcf && echo OK || echo MISMATCH
 ```
 
----
 
-## Performance Notes
-
-- **Streaming:** Processes line-by-line; memory footprint is small.
-- **I/O bound:** Use pipes for compressed input and for direct compression of output.
-- **Parallelism:** For many files, parallelize at the shell level (e.g., `GNU parallel`).
-
----
-
-## Compatibility
-
-- **VCF spec:** Script preserves column order; only replaces **POS** on data lines.
-- **Headers:** Unmodified.
-- **Compressed I/O:** Use `zcat`/`bgzip`/`tabix` as shown.
-
----
-
-## Troubleshooting
-
-- **Empty POS in output**
-  - Likely the ID doesn’t contain three underscore-delimited tokens.
-  - Inspect a few IDs: `awk -F'\t' '!/^#/ {print $3; if(++n==10) exit}' input.vcf`.
-- **Broken pipe with **``
-  - Usually harmless; `bgzip` finished before the producer. Add `set -o pipefail` in your pipelines if you need strict failure.
-- **Windows gotchas**
-  - Use **WSL** or **Git Bash**; ensure LF line endings.
-
----
-
-## FAQ
-
-**Q: Can I keep the original POS somewhere?**\
-A: Not in this minimal wrapper. If needed, post-process to add an `INFO` tag or keep a copy of the original file.
-
-**Q: My IDs are **``** with colons.**\
-A: Adjust the delimiter to `":"` and pick the correct token (see customization).
-
-**Q: Can I run on many files?**\
-A: Yes—wrap in a `for` loop or use `parallel`.
-
----
-
-## Contributing
-
-- Keep the wrapper minimal; avoid changing AWK logic unless documenting the reason.
-- Add test snippets for any new ID formats.
-
----
-
-## Versioning
-
-- **v1.0.0** — Initial wrapper and documentation.
-
----
-
-## License
-
-Choose a license for your repository (e.g., MIT). Add it to your repo and reference it here.
 
