@@ -23,8 +23,9 @@ scaffold_ID_No.txt: newline-separated list of scaffold numbers (only numeric par
 
 ```
 parallel -j 16 -a scaffold_ID_No.txt \
-'awk -v c="scaffold_{}" '\''BEGIN{OFS="\t"} /^#/ {print > (c".vcf")} !/^#/ && $1 == c {print > (c".vcf")}'\'' /path/to/VCF/corrected_pos.vcf'
-
+  'awk -v c="scaffold_{}" \
+    '\''BEGIN{OFS="\t"} /^#/ {print > (c".vcf")} !/^#/ && $1 == c {print > (c".vcf")}'\'' \
+    /path/to/VCF/corrected_pos.vcf'
 ```
 ### Optional file organization
 
