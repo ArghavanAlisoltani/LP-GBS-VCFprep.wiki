@@ -16,9 +16,9 @@ Welcome to the _LP-GBS-VCFprep_ wiki!
 
 [[S4-Remove sites with no heterozygotes (no alt allele) (S4_no_het_filter_parallel.sh)]]
 
-[[S5-Remove invalid REF alleles (S5_valid_ref_parallel.sh]]
+[[S5-Remove invalid REF alleles (S5_valid_ref_parallel.sh)]]
 
-[[S6-Convert multi allelic to biallelic (S6_multi_to_bi_parallel.sh]]
+[[S6-Convert multi allelic to biallelic (S6_multi_to_bi_parallel.sh)]]
 
 [[S7-Resolve duplicates via two rules (S7_two_rules_filter_parallel.sh)]]
 
