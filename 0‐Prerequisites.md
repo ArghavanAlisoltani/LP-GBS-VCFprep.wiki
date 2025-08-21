@@ -3,10 +3,11 @@
 GNU Parallel
 awk (gawk/mawk/posix awk)
 bcftools
+python
 
 ---
-### Stats on original data
-#### get the range of positions for the original VCF file
+## Stats on original data
+### 1- get the range of positions for the original VCF file
 
 ```
 echo -e "scaffold\tmin_pos\tmax_pos\tn_sites" > ranges_GBStags_to_Lpine.merged.scaffold.final.tsv
@@ -23,3 +24,9 @@ END {
 ```
 
 ---
+### 2- get the number of samples in the vcf file
+#### you may want to repeat the following after filtering taxa step
+
+```
+awk -F'\t' '/^#CHROM/ {print NF-9}' GBStags_to_Lpine.merged.scaffold.final.vcf
+```
