@@ -10,28 +10,30 @@ Welcome to the _LP-GBS-VCFprep_ wiki!
 
 [[3a‐Heterozygosity per Scaffold (S3a_het_summary_parallel.sh)]]
 
-[[3b_Check presence of duplicate positions (S3b_check_for_duplicate_pos_parallel.sh)]]
+[[3b-Check presence of duplicate positions (S3b_check_for_duplicate_pos_parallel.sh)]]
 
-[[S3c_Detect poly duplicates (S3c_poly_duplicate_parallel.sh)]]
+[[S3c-Detect poly duplicates (S3c_poly_duplicate_parallel.sh)]]
 
-[[S4-Remove-sites-with-no-heterozygotes or no alt allele (S4_no_het_filter_parallel.sh)]]
+[[S4-Remove sites with no heterozygotes (no alt allele) (S4_no_het_filter_parallel.sh)]]
 
-[[6-Remove-sites-with-no-heterozygotes]]
+[[S5-Remove invalid REF alleles (S5_valid_ref_parallel.sh]]
 
-[[7-Remove-invalid-REF-alleles]]
+[[S6-Convert multi allelic to biallelic (S6_multi_to_bi_parallel.sh]]
 
-[[8-Convert-multi-allelic-to-biallelic]]
+[[S7-Resolve duplicates via two rules (S7_two_rules_filter_parallel.sh)]]
 
-[[9-Resolve-duplicates-via-two-rules]]
+[[8a‐ similar to 3a Heterozygosity per Scaffold two rules (S8a_het_summary_parallel.sh)]]
 
-[[10-Random-tie-breaker-optional]]
+[[8b- similar to 3b Check presence of duplicate positions two rules (S8b_check_for_duplicate_pos_parallel.sh)]]
 
-[[11-Subset-to-traited-samples-1489-taxa]]
+[[S8c- similar to 3c Detect poly duplicates two rules (S8c_poly_duplicate_parallel.sh)]]
 
-[[12-Sites-with-50-percent-missing-genotypes]]
 
-[[13-Phasing-and-Imputation-optional]]
+
+[[S-Random-tie-breaker-optional]]
+
+[[S9-Subset to samples with metadata 1489 taxa]]
+
+[[S10-Phasing and Imputation optional]]
 
 [[Recommended-file-hygiene]]
-
-[[Inputs-and-Outputs-per-script]]
