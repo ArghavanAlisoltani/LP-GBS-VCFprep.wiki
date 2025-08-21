@@ -1,9 +1,9 @@
 ### Requirements for running various scripts
 
-GNU Parallel
-awk (gawk/mawk/posix awk)
-bcftools
-python
+#### GNU Parallel
+#### awk (gawk/mawk/posix awk)
+#### bcftools
+#### python
 
 ---
 ## Stats on original data
