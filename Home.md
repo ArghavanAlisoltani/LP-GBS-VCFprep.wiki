@@ -14,6 +14,8 @@ Welcome to the _LP-GBS-VCFprep_ wiki!
 
 [[S3c_Detect poly duplicates (S3c_poly_duplicate_parallel.sh)]]
 
+[[S4-Remove-sites-with-no-heterozygotes or no alt allele (S4_no_het_filter_parallel.sh)]]
+
 [[6-Remove-sites-with-no-heterozygotes]]
 
 [[7-Remove-invalid-REF-alleles]]
