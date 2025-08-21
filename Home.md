@@ -1,4 +1,4 @@
-## Welcome to the _LP-GBS-VCFprep_ wiki!
+### Welcome to the _LP-GBS-VCFprep_ wiki!
 
 [[Home]] — overview and pipeline diagram
 
