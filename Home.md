@@ -8,7 +8,7 @@ Welcome to the _LP-GBS-VCFprep_ wiki!
 
 [[2‐Split Scaffolds (S2_parallel_split.sh)]]
 
-[[3‐Heterozygosity per Scaffold (3‐het_summary_parallel.sh)]]
+[[3a‐Heterozygosity per Scaffold (3a‐het_summary_parallel.sh)]]
 
 [[4-Check presence of duplicate positions (S4_check_for_duplicates_parallel.sh)]]
 
