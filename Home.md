@@ -12,7 +12,7 @@ Welcome to the _LP-GBS-VCFprep_ wiki!
 
 [[3b‐Check presence of duplicate positions (S3b_check_for_duplicate_pos_parallel.sh)]]
 
-[[[S3c‐Detect poly duplicates (S3c_poly_duplicate_parallel.sh)]]
+[[S3c‐Detect poly duplicates (S3c_poly_duplicate_parallel.sh)]]
 
 [[S4-Remove sites with no heterozygotes (no alt allele) (S4_no_het_filter_parallel.sh)]]
 
