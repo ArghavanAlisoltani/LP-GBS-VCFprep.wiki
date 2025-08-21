@@ -26,6 +26,9 @@ No third-party Python libraries required (uses only collections.defaultdict from
 #### From the directory containing your *.vcf files:
 
 ### Script
+** In the last line of the script, replace /path/to/vcfs/*.vcf with the path to your VCF files.
+
+
 ```
 parallel -j 16 'mkdir -p dup_summaries; \
 python3 - "{}" > dup_summaries/{/.}.duplicates.txt <<'"'"'PY'"'"'
@@ -49,7 +52,7 @@ duplicates = {k: v for k, v in pos_count.items() if v > 1}
 for k, v in duplicates.items():
     print(f"Duplicate at {k}, count: {v}")
 PY
-' ::: *.vcf
+' ::: /path/to/vcfs/*.vcf
 ```
 ---
 ### Outputs
