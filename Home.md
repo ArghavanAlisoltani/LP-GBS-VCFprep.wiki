@@ -10,7 +10,7 @@ Welcome to the _LP-GBS-VCFprep_ wiki!
 
 [[3a‐Heterozygosity per Scaffold (S3a_het_summary_parallel.sh)]]
 
-[[3b-Check presence of duplicate positions (S3b_check_for_duplicate_pos_parallel.sh)]]
+[[3b‐Check presence of duplicate positions (S3b_check_for_duplicate_pos_parallel.sh)]]
 
 [[S3c-Detect poly duplicates (S3c_poly_duplicate_parallel.sh)]]
 
