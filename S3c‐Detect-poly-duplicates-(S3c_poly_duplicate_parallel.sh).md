@@ -2,7 +2,7 @@
 #### This page documents the GNU Parallel + Python workflow you pasted above. It scans each *.vcf file, finds duplicated sites (same CHROM:POS appearing >1 time), and for those duplicates computes allele counts and % frequencies per scaffold. One output CSV is produced per scaffold and per VCF.
 
 ---
-### What the code does (in plain English)
+### What the code does
 
 Parallelizes over files: Uses GNU parallel to run the same Python logic on every *.vcf in the current directory (up to 16 at once).
 Autodiscovers scaffolds: For each VCF, the Python code enumerates the CHROM values present (so you dont have to hard-code them).
