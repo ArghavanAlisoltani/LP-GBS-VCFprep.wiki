@@ -2,13 +2,13 @@
 
 ---
 ### Script
-** In the the script, replace /path/to/vcfs/*.vcf with the path to your VCF files.
+** In the the script, replace input and output paths with your desired paths.
 
 ```
 # Inputs
-IN_DIR="/scratch/arghavan/LP/vcf_v1/Aria_processed/S6_multi_to_bi/biallelic_filtered"
+IN_DIR="/path/to/biallelic_filtered"
 # Outputs
-OUT_DIR="/scratch/arghavan/LP/vcf_v1/Aria_processed/S7_two_rules_filter/tworules_filtered"
+OUT_DIR="path/to/tworules_filtered"
 
 find "$IN_DIR" -type f -name '*.vcf' \
 | parallel -j 16 '
