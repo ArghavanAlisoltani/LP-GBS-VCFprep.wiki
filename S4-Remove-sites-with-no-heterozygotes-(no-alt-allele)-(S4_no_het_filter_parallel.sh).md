@@ -2,6 +2,13 @@
 
 Filters each input VCF to only those variant lines where any sample is heterozygous, preserving the original headers. One filtered VCF is written per input file.
 
+---
+### Prerequisites
+Python 3.8+
+GNU Parallel (e.g., sudo apt-get install parallel or brew install parallel)
+pandas (only because the original code imports it)
+Install: pip install pandas
+Note: The script does not actually use pandas. You can safely remove import pandas as pd from the code to drop this dependency.
 
 ---
 ### Script
@@ -41,3 +48,27 @@ PY
 ```
 
 ---
+### Outputs
+Filtered VCFs: het_filtered/<vcf-basename>_het_filtered.vcf
+Per-file logs: het_filtered/<vcf-basename>.het_filter.log
+---
+
+Customization Points (what you might want to change)
+
+Parallelism / throughput
+
+-j 16 → change to match your CPU/core count.
+
+Which files to process
+The tail of the command is ::: /path/to/vcfs/*.vcf
+Change the glob (e.g., data/*.vcf, **/*.vcf) or feed an explicit list.
+Output location & naming
+Output directory: het_filtered/ (created if missing).
+
+Output suffix: "_het_filtered.vcf".
+
+Edit these two lines if you prefer a different path or suffix:
+
+```
+output_file = os.path.join("het_filtered", f"{vcf_stem}_het_filtered.vcf")
+```
