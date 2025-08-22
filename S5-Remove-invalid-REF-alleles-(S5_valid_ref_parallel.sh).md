@@ -3,7 +3,8 @@
 ---
 ### Script
 
-** In the last line of the script, replace /path/to/vcfs/*.vcf with the path to your VCF files.
+** In the last line of the script, replace /path/to/het_filtered with the path to your VCF files generated in S4 step.
+
 
 ```
 # Process all .vcf files under S4_filt_no_het/het_filtered (no .gz handling)
