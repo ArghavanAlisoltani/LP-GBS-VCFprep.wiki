@@ -6,7 +6,7 @@
 
 ---
 ### Script
-** In the last line of the script, replace /path/to/het_ref_filtered with the path to your VCF files generated in S5 step.
+** In the the script, replace /path/to/het_ref_filtered with the path to your VCF files generated in S5 step.
 
 ```
 # Change the path if needed; this targets VCFs produced in the previous step
