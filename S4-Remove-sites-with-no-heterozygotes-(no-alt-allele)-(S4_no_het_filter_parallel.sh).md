@@ -36,7 +36,7 @@ with open(vcf_file, "r") as fin, open(output_file, "w") as fout:
             if any("/" in g and g.split("/")[0] != g.split("/")[1] for g in gt_calls if g != "./."):
                 fout.write(line)
 PY
-' ::: *.vcf
+' ::: /path/to/vcfs/*.vcf
 
 ```
 
