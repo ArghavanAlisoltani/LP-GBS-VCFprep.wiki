@@ -1,4 +1,5 @@
 ## The below steps are being used for sorting, merging and filtering for samples of interest based on the results generated in S7.
+
 ---
 ### S9a Sorting
 ### vcftools and gnu-parallel are required modules
@@ -14,4 +15,7 @@ parallel --bar -j16 \
   'vcf-sort {} > '"$out"'/{/.}.sorted.vcf 2> '"$out"'/{/.}.log' \
   ::: /path_to/S7_two_rules_filter/tworules_filtered/*.vcf
 ```
+
+### S9b merging
+
 
