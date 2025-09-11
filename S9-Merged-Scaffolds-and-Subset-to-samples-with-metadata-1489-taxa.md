@@ -15,7 +15,42 @@ parallel --bar -j16 \
   'vcf-sort {} > '"$out"'/{/.}.sorted.vcf 2> '"$out"'/{/.}.log' \
   ::: /path_to/S7_two_rules_filter/tworules_filtered/*.vcf
 ```
+---
+### S9b Merging
+### vcftools and gnu-parallel are required modules
+---
+### Script 
+#### ordered_scaff.txt file is to guide for merging order
 
-### S9b merging
+```
+cd sorted 
+vcf-concat $(cat ordered_scaff.txt) > ../All_merged_sorted_tworules.vcf
 
+```
+---
+### S9c keeping samples of interest
 
+### script 
+/^#CHROM/ {
+    for (i=1; i<=NF; i++) {
+        if (i <= 9 || $i in samples_to_keep) {
+            keep_idx[i] = 1
+            col_order[++n] = i
+        }
+    }
+    # print header
+    for (i=1; i<=n; i++) {
+        printf "%s%s", $(col_order[i]), (i<n ? "\t" : "\n")
+    }
+    next
+}
+{
+    for (i=1; i<=n; i++) {
+        printf "%s%s", $(col_order[i]), (i<n ? "\t" : "\n")
+    }
+}
+' /path/to/All_merged_sorted_tworules.vcf > All_taxa_merged_sorted_tworules.vcf
+
+```
+---
+### S9D renaming samples
