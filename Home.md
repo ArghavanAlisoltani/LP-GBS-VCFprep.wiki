@@ -28,7 +28,7 @@
 
 [[S8c- similar to 3c Detect poly duplicates two rules (S8c_poly_duplicate_parallel.sh)]]
 
-[[S9-Subset to samples with metadata 1489 taxa]]
+[[S9-Merged Scaffolds and Subset to samples with metadata 1489 taxa]]
 
 [[S10-Phasing and Imputation optional]]
 
