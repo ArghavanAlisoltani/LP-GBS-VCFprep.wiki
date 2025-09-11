@@ -31,6 +31,7 @@ vcf-concat $(cat ordered_scaff.txt) > ../All_merged_sorted_tworules.vcf
 ### S9c keeping samples of interest
 
 ### script 
+```
 /^#CHROM/ {
     for (i=1; i<=NF; i++) {
         if (i <= 9 || $i in samples_to_keep) {
