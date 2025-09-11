@@ -1,4 +1,4 @@
-## The below steps are being used for sorting, merging and filtering for samples of interest based on the results generated in S7.
+### The below steps are being used for sorting, merging, filtering for samples of interests and sample renaming  based on the results generated in S7.
 
 ---
 ### S9a Sorting
